@@ -9,6 +9,12 @@ sourceSets {
             include 'BowtieJsonSchemaValidator.java'
         }
     }
+    test {
+        java {
+            srcDir '.'
+            include 'BowtieJsonSchemaValidatorTest.java'
+        }
+    }
 }
 
 repositories {
@@ -24,6 +30,12 @@ def harnessImplementation = [
 
 dependencies {
     implementation "$harnessImplementation.group:$harnessImplementation.name:$harnessImplementation.version"
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+test {
+    useJUnitPlatform()
 }
 
 jar {
