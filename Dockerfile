@@ -1,4 +1,4 @@
-FROM gradle:9.9.2-jdk17 AS builder
+FROM gradle:9.9.3-jdk17 AS builder
 COPY BowtieJsonSchemaValidator.java /opt/app/BowtieJsonSchemaValidator.java
 COPY BowtieJsonSchemaValidatorTest.java /opt/app/BowtieJsonSchemaValidatorTest.java
 COPY build.gradle /opt/app/build.gradle
